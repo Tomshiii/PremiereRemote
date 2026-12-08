@@ -1,84 +1,74 @@
 {
-  "id": "de.sebinside.premiereremote",
-  "name": "PremiereRemote",
-  "version": "4.0.2",
-  "main": "build/index.html",
-  "host": {
-    "app": "premierepro",
-    "minVersion": "27.0"
-  },
-  "manifestVersion": 5,
-  "requiredPermissions": {
-    "localFileSystem": "fullAccess",
-    "clipboard": "readAndWrite",
-    "network": {
-      "domains": "all"
-    }
-  },
-  "entrypoints": [
+  "entrypoints":[
     {
-      "id": "de.sebinside.premiereremote.statuspanel",
-      "type": "panel",
-      "minimumSize": {
-        "width": 310,
-        "height": 160
-      },
-      "maximumSize": {
-        "width": 800,
-        "height": 500
-      },
-      "preferredDockedSize": {
-        "width": 310,
-        "height": 200
-      },
-      "preferredFloatingSize": {
-        "width": 420,
-        "height": 210
-      },
-      "label": {
-        "default": "PremiereRemote"
-      },
-      "icons": [
+      "icons":[
         {
-          "width": 23,
-          "height": 23,
-          "path": "icons/dark.png",
-          "scale": [
+          "height":23,
+          "path":"icons/dark.png",
+          "scale":[
             1,
             2
           ],
-          "theme": [
+          "theme":[
             "darkest",
             "dark",
             "medium"
-          ]
+          ],
+          "width":23
         },
         {
-          "width": 23,
-          "height": 23,
-          "path": "icons/light.png",
-          "scale": [
+          "height":23,
+          "path":"icons/light.png",
+          "scale":[
             1,
             2
           ],
-          "theme": [
+          "theme":[
             "lightest",
             "light"
-          ]
+          ],
+          "width":23
         }
-      ]
+      ],
+      "id":"de.sebinside.premiereremote.statuspanel",
+      "label":{
+        "default":"PremiereRemote"
+      },
+      "maximumSize":{
+        "height":500,
+        "width":800
+      },
+      "minimumSize":{
+        "height":160,
+        "width":310
+      },
+      "preferredDockedSize":{
+        "height":200,
+        "width":310
+      },
+      "preferredFloatingSize":{
+        "height":210,
+        "width":420
+      },
+      "type":"panel"
     }
   ],
-  "icons": [
+  "host":{
+    "app":"premierepro",
+    "minVersion":"25.6"
+  },
+  "icons":[
     {
-      "width": 48,
-      "height": 48,
-      "path": "icons/plugin-icon.png",
-      "scale": [
+      "height":48,
+      "path":"icons/plugin-icon.png",
+      "scale":[
         1,
         2
       ],
-      "theme": [
+      "species":[
+        "generic"
+      ],
+      "theme":[
         "darkest",
         "dark",
         "medium",
@@ -86,9 +76,20 @@
         "light",
         "all"
       ],
-      "species": [
-        "generic"
-      ]
+      "width":48
     }
-  ]
+  ],
+  "id":"de.sebinside.premiereremote",
+  "main":"build/index.html",
+  "manifestVersion":5,
+  "name":"PremiereRemote",
+  "requiredPermissions":{
+    "clipboard":"readAndWrite",
+    "localFileSystem":"fullAccess",
+    "network":{
+      "domains":
+        "all"
+    }
+  },
+  "version":"4.0.7"
 }
