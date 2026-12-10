@@ -60,7 +60,7 @@
   "icons":[
     {
       "height":48,
-      "path":"icons/plugin-icon.png",
+      "path": "icons/plugin.png",
       "scale":[
         1,
         2
